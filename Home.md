@@ -19,4 +19,5 @@ Hero values are based on lvl 15, skill values are based on lvl 4, and ultimate v
 The **range system** can be visualized on the [skills.js](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/game/skills.js) file at the [game javascript directory](https://github.com/rafaelcastrocouto/dotacard/tree/gh-pages/game) and is used for both attack distance and movement range.
 
 Fell free to make any [suggestions on hero balances here](https://github.com/rafaelcastrocouto/dotacard/issues/5)
+
 [Enjoy!](http://dotacard.herokuapp.com/)
