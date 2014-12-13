@@ -1,5 +1,3 @@
-### Welcome to the wiki!
-
 The **main objective** is the destruction of the enemy tower.
 
 Heroes and towers are on the map and attack and move pretty much like DOTA ( left-click: select and right-click: move/attack ). Hero values are based on lvl 15, skill values are based on lvl 4, and ultimate values are based on lvl 2, which should reflect a mid/late game. 
