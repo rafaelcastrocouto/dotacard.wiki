@@ -68,17 +68,17 @@ Hero values are based on lvl 15, skill values are based on lvl 4, and ultimate v
 **Range System** 
 
 <pre>
-        0     1      2        3         4          5           6          7           8
- range:         |  Melee |  Short  | Ranged  |   Long
- speed:    Slow | Normal |  Fast                                          ▒          ▒▒▒
-                                                   ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
-                              ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
-              ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
-        ▓    ▒▓▒    ▒▓▒     ▒░▓░▒     ▒░▓░▒     ▒░░▓░░▒     ▒░░▓░░▒   ▒░░░▓░░░▒   ▒░░░▓░░░▒
-              ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
-                              ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
-                                                   ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
-                                                                          ▒          ▒▒▒
+      0     1      2        3         4          5           6          7           8
+range:        |  Melee |  Short  | Ranged  |   Long
+speed:   Slow | Normal |  Fast                                          ▒          ▒▒▒
+                                                 ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
+                            ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
+            ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
+      ▓    ▒▓▒    ▒▓▒     ▒░▓░▒     ▒░▓░▒     ▒░░▓░░▒     ▒░░▓░░▒   ▒░░░▓░░░▒   ▒░░░▓░░░▒
+            ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
+                            ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
+                                                 ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
+                                                                        ▒          ▒▒▒
 </pre>
 
 The most crucial part of developing a new hero is how to adapt his skills into the DotaCard game system. This can be trivial, like the direct damage of Lina's ultimate (Laguna Blade) or really tricky, like Magnus ultimate (Reverse Polarity).
