@@ -116,4 +116,14 @@ Next is the hard part, implement the skills in game. If you are following this c
 
 Another way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills) in order to understand the logic behind casting in DotaCard. Of course you might need other methods and properties in [other modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules) and it might even be the case of creating new functions in order to be able to implement the new hero. If you think that's the case, you should tell me in the corresponding hero's issue so I can give you some extra help.
 
-[**Enjoy!**][1]
+[**Don't forget to take a break and just play!**][1]
+
+Powered by
+
+[![Powered by Github, Heroku, Grunt and Jquery](http://rafaelcastrocouto.github.io/dotacard/client/img/banner-poweredby.jpg)][1]
+
+__[GPL License](http://opensource.org/licenses/gpl-3.0.html)__
+
+**DotA**, and **Defense of the Ancients** are trademarks and/or registered trademarks of [Valve Corporation](http://www.valvesoftware.com/).
+
+---
