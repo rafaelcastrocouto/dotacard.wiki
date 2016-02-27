@@ -116,6 +116,8 @@ Next is the hard part, implement the skills in game. If you are following this c
 
 Another way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills) in order to understand the logic behind casting in DotaCard. Of course you might need other methods and properties in [other modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules) and it might even be the case of creating new functions in order to be able to implement the new hero. If you think that's the case, you should tell me in the corresponding hero's issue so I can give you some extra help.
 
+As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. Then you can use `node server.js` to setup your localhost and test if everything worked out as you expected. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from the developer tools window.
+
 [**Don't forget to take a break and just play!**][1]
 
 Powered by
