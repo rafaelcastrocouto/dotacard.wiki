@@ -1,3 +1,10 @@
+[1]: http://dotacard.herokuapp.com
+
+[2]: https://github.com/rafaelcastrocouto/dotacard/fork
+
+[3]: https://github.com/rafaelcastrocouto/dotacard/archive/gh-pages.zip
+
+
 # Welcome to DotaCard Wiki 
 
 Here you can learn more on how to play the game and how to help on the game development.
@@ -37,7 +44,9 @@ Fell free to make any [suggestions on hero balances here](https://github.com/raf
 
     2 - [Fork][2] or [download][3] this repository
 
-    3 - Run the following command in a [terminal](https://help.ubuntu.com/community/UsingTheTerminal), at the repository folder:
+    3 - Run the following commands in a [terminal](https://help.ubuntu.com/community/UsingTheTerminal), at the repository folder:
+
+    `npm install` and press **Enter** (it worked if it ends with ok)
 
     `HOST=localhost PORT=80 node server.js` and press **Enter**
 
@@ -51,7 +60,9 @@ Fell free to make any [suggestions on hero balances here](https://github.com/raf
 
     2 - [Fork][2] or [download][3] this repository (Alt [Github for Windows](https://windows.github.com/))
 
-    3 - Run the following command in a [prompt](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window), at the repository folder, type
+    3 - Run the following commands in a [prompt](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window), at the repository folder, type
+
+    `npm install` and press **Enter** (it worked if it ends with ok)
 
     `set HOST=localhost& set PORT=80& node server.js` and press **Enter**
 
@@ -105,4 +116,4 @@ Next is the hard part, implement the skills in game. If you are following this c
 
 Another way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills) in order to understand the logic behind casting in DotaCard. Of course you might need other methods and properties in [other modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules) and it might even be the case of creating new functions in order to be able to implement the new hero. If you think that's the case, you should tell me in the corresponding hero's issue so I can give you some extra help.
 
-[**Enjoy!**](http://dotacard.herokuapp.com/)
+[**Enjoy!**][1]
