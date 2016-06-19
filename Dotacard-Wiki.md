@@ -74,6 +74,8 @@ Fell free to make any [suggestions on hero balances here](https://github.com/raf
 
 The card **turn based system** implemented has the objective of keeping possible a **real match** with actual cards, a 10-sided dice, a paper and a pencil. 
 
+The most crucial part of developing a new hero is how to adapt his skills into the DotaCard game system. This can be trivial, like the direct damage of Lina's ultimate (Laguna Blade) or really tricky, like Magnus ultimate (Reverse Polarity).
+
 Hero values are based on lvl 15, skill values are based on lvl 4, and ultimate values are based on lvl 2, which should reflect a mid/late game. The **armor and magic resistance** have been adapted to percentages in order to make damage calculation easier in a real match. 
 
 **Range System** 
@@ -92,8 +94,6 @@ speed:   Slow | Normal |  Fast                                          ▒     
                                                                         ▒          ▒▒▒
 </pre>
 
-The most crucial part of developing a new hero is how to adapt his skills into the DotaCard game system. This can be trivial, like the direct damage of Lina's ultimate (Laguna Blade) or really tricky, like Magnus ultimate (Reverse Polarity).
-
 Once you are clear on how to implement all hero skills you are **extremely advised** to [open an issue](https://github.com/rafaelcastrocouto/dotacard/issues/new) titled with the hero name and explaining how you intend to adapt his skills just to be sure your work will be quickly accepted. And I will get in touch with Dopatwo in order to make some real nice images!
 
 Now let's begin to write some actual code. All static values are stored in [JSON](http://www.json.org/) files inside the [json folder](https://github.com/rafaelcastrocouto/dotacard/tree/gh-pages/client/json). First edit [heroes.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/heroes.json) in order to include your **hero and his attributes**. All attack speed related bonus should be translated into damage bonus. This should be really straight forward and you here are some guides on how to get the right numbers:
@@ -108,24 +108,20 @@ Now let's begin to write some actual code. All static values are stored in [JSON
 
 Now you must add the **skills and their values** in [skills.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/skills.json). If any skill generates a buff/curse it should be included in [buffs.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/buffs.json). If any skill summons a unit it should be included in [units.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/units.json).
 
-Next is the hard part, implement the skills in game. If you are following this carefully you should know by now that this should be done in [the skills directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills). In order to accomplish this, you will have to **learn the available methods** in the [game client modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules). This is a huge amount of data and contains almost all game logics, so in order to make it easier and faster you should focus on some files. 
+Next is the hard part, implement the skills in game. If you are following this carefully you should know by now that this should be done in [the skills directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills). In order to accomplish this, you will have to **learn the available methods** in the [game client modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules). This is a huge amount of data and contains almost all game logics, so in order to make it easier and faster you should focus on some files. Here are a few of the most important ones:
 
  * [game.card](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/card.js), where you can find methods like `game.card.select`, `game.card.move` and , `game.card.discard`;
  * [game.map](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/map.js), where you can find methods like `game.map.getX`, `game.card.inRange` and , `game.card.mirrorPosition`;
  * [game.player](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/player.js) and [game.enemy](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/enemy.js), where you can find methods like `game.player.buyCard`/`game.enemy.buyCard`.
 
-Another way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills) in order to understand the logic behind casting in DotaCard. Of course you might need other methods and properties in [other modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules) and it might even be the case of creating new functions in order to be able to implement the new hero. If you think that's the case, you should tell me in the corresponding hero's issue so I can give you some extra help.
+Another way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills) in order to understand the logic behind casting in DotaCard. Of course you might need other methods and properties in [other modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules) and it might even be the case of creating new functions in order to be able to implement the new hero. If you think that's the case, you should tell me in the corresponding hero's issue so I can give you some extra help. If there's no issue about your hero, go on and feel free to create one yourself!
 
 As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. Then you can use `node server.js` to setup your localhost and test if everything worked out as you expected. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from the developer tools window.
 
 [**Don't forget to take a break and just play!**][1]
 
+---
+
 Powered by
 
 [![Powered by Github, Heroku, Grunt and Jquery](http://rafaelcastrocouto.github.io/dotacard/client/img/banner-poweredby.jpg)][1]
-
-__[GPL License](http://opensource.org/licenses/gpl-3.0.html)__
-
-**DotA**, and **Defense of the Ancients** are trademarks and/or registered trademarks of [Valve Corporation](http://www.valvesoftware.com/).
-
----
