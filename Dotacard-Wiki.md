@@ -1,3 +1,13 @@
+[1]: http://dotacard.herokuapp.com
+
+[2]: https://github.com/rafaelcastrocouto/dotacard/fork
+
+[3]: https://github.com/rafaelcastrocouto/dotacard/archive/gh-pages.zip
+
+[4]: http://steamcommunity.com/sharedfiles/filedetails/?id=500624204
+
+[5]: http://dotacard.ga
+
 ## How to Play
 
 The main **objective** is the destruction of the enemy **tower**. The game is turn based and you are only able to perform actions during your turn.
