@@ -20,6 +20,6 @@
 
 Here you can learn more on how to play the game and how to help on the game development.
 
-* [How to Play](#how-to-play)
-* [How to setup a local server](#how-to-setup-a-local-server)
-* [How to develop a new hero](#how-to-develop-a-new-hero)
+* [How to Play](https://github.com/rafaelcastrocouto/dotacard/wiki/Dotacard-Wiki#how-to-play)
+* [How to setup a local server](https://github.com/rafaelcastrocouto/dotacard/wiki/Dotacard-Wiki#how-to-setup-a-local-server)
+* [How to develop a new hero](https://github.com/rafaelcastrocouto/dotacard/wiki/Dotacard-Wiki#how-to-develop-a-new-hero)
