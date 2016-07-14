@@ -70,7 +70,7 @@ Fell free to make any [suggestions on hero balances here](https://github.com/raf
 
     You can also run `server.bat` as an alternative to step 3
 
-    And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/)
+    And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
 
 ## How to develop a new hero
 
