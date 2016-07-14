@@ -74,7 +74,10 @@ The card **turn based system** implemented has the objective of keeping possible
 
 The most crucial part of developing a new hero is how to adapt his skills into the DotaCard game system. This can be trivial, like the direct damage of Lina's ultimate (Laguna Blade) or really tricky, like Magnus ultimate (Reverse Polarity).
 
-Hero values are based on lvl 15, skill values are based on lvl 4, and ultimate values are based on lvl 2, which should reflect a mid/late game. The **armor and magic resistance** have been adapted to percentages in order to make damage calculation easier in a real match. 
+Hero values are based on lvl 15, skill values are based on lvl 4, and ultimate values are based on lvl 2, which should reflect a mid/late game. The **armor and magic resistance** have been adapted to absolute damage reduction values in order to make damage calculation easier in a real match.
+
+     Total physical damage = physical damage - armor
+     Total magical damage = magical damage - resistance   
 
 **Range System** 
 
@@ -92,9 +95,9 @@ Speed:   Slow | Normal |  Fast                                          ▒     
                                                                         ▒          ▒▒▒
 </pre>
 
-Once you are clear on how to implement all hero skills you are **extremely advised** to [open an issue](https://github.com/rafaelcastrocouto/dotacard/issues/new) titled with the hero name and explaining how you intend to adapt his skills just to be sure your work will be quickly accepted. And I will get in touch with Dopatwo in order to make some real nice images!
+Once you are clear on how to implement all hero skills you are **extremely advised** to [open an issue](https://github.com/rafaelcastrocouto/dotacard/issues/new) titled with the hero name and explaining how you intend to adapt his skills just to be sure your work will be quickly accepted. And I will get in touch with [Dopatwo](https://www.youtube.com/user/dopatwo) in order to make some real nice images for your hero cards!
 
-Now let's begin to write some actual code. All static values are stored in [JSON](http://www.json.org/) files inside the [json folder](https://github.com/rafaelcastrocouto/dotacard/tree/gh-pages/client/json). First edit [heroes.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/heroes.json) in order to include your **hero and his attributes**. All attack speed related bonus should be translated into damage bonus. This should be really straight forward and you here are some guides on how to get some reasonable starting numbers:
+Now it's time to write some actual code. All static values (database) are stored in [JSON](http://www.json.org/) files inside the [json folder](https://github.com/rafaelcastrocouto/dotacard/tree/gh-pages/client/json). First edit [heroes.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/heroes.json) in order to include your **hero and his attributes**. All attack speed related bonus should be translated into damage bonus. This should be really straight forward and you here are some guides on how to get some reasonable starting numbers:
 
      Damage = (Hero lvl 15 damage * 0.1) + ATS
      ATS = (1 + ATS%) / BAT  (avarage BAT = 1.7)
@@ -104,16 +107,17 @@ Now let's begin to write some actual code. All static values are stored in [JSON
      Ults = All values based on ult lvl 2
      Skill card count = 50/cooldown + 50/manacost
 
-Now you must add the **skills and their values** in [skills.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/skills.json). If any skill generates a buff/curse it should be included in [buffs.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/buffs.json). If any skill summons a unit it should be included in [units.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/units.json).
+Now you must add the **skills and their values** in [skills.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/skills.json). If any skill generates a buff/curse, it should be included in [buffs.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/buffs.json). If any skill summons a unit, it should be included in [units.json](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/json/units.json).
 
-Next is the hard part, implement the skills in game. If you are following this carefully you should know by now that this should be done in [the skills directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills). In order to accomplish this, you will have to **learn the available methods** in the [game client modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules). This is a huge amount of data and contains almost all game logics, so in order to make it easier and faster you should focus on some files. Here are a few of the most important ones:
+Next is the hard part, implement the skills in game. If you are following this carefully and explored a little the [client directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/), you should know by now that the skill should be coded in the [skills directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills/). In order to accomplish this, you will have to **learn the available methods** in the [game client modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/). This is a huge amount of data and contains almost all game logics, so in order to make it easier and faster, you should focus on the most common files. Here are a few of the important ones:
 
- * [game.card](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/card.js), where you can find methods like `game.card.select`, `game.card.move` and , `game.card.discard`;
- * [game.map](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/map.js), where you can find methods like `game.map.getX`, `game.card.inRange` and , `game.card.mirrorPosition`;
- * [game.player](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/player.js) and [game.enemy](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/enemy.js), where you can find methods like `game.player.buyCard`/`game.enemy.buyCard`.
+  * [game.card](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/card.js), where you can find methods like `game.card.select`, `game.card.move` and , `game.card.discard`;
+  * [game.player](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/player.js) and [game.enemy](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/enemy.js), where you can find methods like `game.player.attack`, game.player.cast` and `game.player.buyCard`.
+  * [game.map](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules/map.js), where you can find methods like `game.map.getX`, `game.card.inRange` and `game.card.mirrorPosition`;
 
-Another way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills) in order to understand the logic behind casting in DotaCard. Of course you might need other methods and properties in [other modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules) and it might even be the case of creating new functions in order to be able to implement the new hero. If you think that's the case, you should tell me in the corresponding hero's issue so I can give you some extra help. If there's no issue about your hero, go on and feel free to create one yourself!
 
-As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. Then you can use `node server.js` to setup your localhost and test if everything worked out as you expected. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from the developer tools window.
+Another way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/skills) in order to understand the logic behind casting in DotaCard. Of course you might need methods and properties from [other modules](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/modules). It might even be the case of creating new functions in order to be able to implement the new hero. If you think that's the case, you should tell me in the corresponding hero's issue so I can give you some extra help. If there's no issue about your hero, go on and create one yourself!
+
+After some coding, you can debug your hero at [http://localhost/debug.html](http://localhost//debug.html) and all changes will be applied after a simple browser reload. As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. Then you can use `node server.js` to setup your localhost and test if everything worked out as you expected. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from chrome developer tools but it can be done in a terminal/prompt as well.
 
 [**Don't forget to take a break and just play!**][1]
