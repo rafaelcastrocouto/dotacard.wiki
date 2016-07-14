@@ -17,21 +17,27 @@ Here you can learn more on how to play the game and how to help on the game deve
 
 The **main objective** is the destruction of the enemy tower. The game is turn based and you are only able to perform actions during your turn.
 
-Heroes and units on the map attack and move pretty much like DOTA ( left-click: select and right-click: move/attack ). Heroes can cast, move or attack once in a round. In order to attack or cast a skill, the target must be in range.
+Heroes and units can move by clicking the green arrows, attack by clicking the red arrows and cast by clicking the blue arrows. Heroes can cast, move or attack once in a round, it's considered an action. In order to attack or cast a skill, the targets must be within range of the attacker/caster.
 
-Skill cards are random picked at the beginning of each turn. Passive skills and instant cast skills do not prevent other actions in the same turn. The number of skills in each deck is determined by both the hero mana and the skill cooldown. The number of cards picked and maximum cards at hand are easily calculated based on the sum of the team heroes total mana pool.
+Diagonal movement is only allowed if the unit isn't slowed and there's a valid vertical path. Cards cannot overlap on the same spot and speed bonus allows one extra vertical movement.
 
-    Eg: Anti Mage (3) + Pudge (2) + Nyx (3) + Crystal (4) + Lone (2) = 3+2+3+4+2 = 14
-    Number of cards per turn = (1 + ManaSum) / 10 = (1 + 14)  / 10 = 15 / 10 = 1.5
-    Math round system (aprox.): (>= .5) Player would pick 2 cards per turn
+Physical attack damage is reduced armor, magic damage is reduced by resistance and pure damage is not reduced. To calculate the final damage all you have to do is subtract [physical damage - armor] and [magic damage - resistance]
 
-    Cards per Turn = 
-      10 to 14 total mana = 2 cards; 
-      15 to 20 total mana = 3 cards;
+Skill cards are randomly picked at the beginning of each turn. Passive skills and instant cast skills do not prevent other actions in the same turn. The number of skills in each deck is determined by both the hero mana and the skill cooldown. The number of cards picked and maximum cards at hand are easily calculated based on the sum of the team heroes total mana pool.
 
-    Max cards at hand = ManaSum / 2 = 14 / 2 = 7
-    Max cards at hand ranges from 5 to 10;
+    Cards per Turn = ManaSum/5              Maximum cards at hand = ManaSum/2
+    10 to 12 total mana = 2 cards;          10 total mana = 5 cards; 
+    12 to 27 total mana = 3 cards;          11 to 12 total mana = 6 cards;
+    18 to 20 total mana = 4 cards;          13 to 14 total mana = 7 cards;
+                                            15 to 16 total mana = 8 cards;
+                                            17 to 18 total mana = 9 cards;
+                                            19 to 20 total mana = 10 cards;
 
+If a player don't take any action with a hero that's channeling an ability, the channel will continue at the end of the turn. Stunning a a hero that's channeling an ability interrupt the cast.
+
+If a hero dies, he will reborn after 8 turns. Every time a player hero is brought back to life, the player fountain loses one hit point. If a card is placed on the bottom left spot (aka fountain area), it will regenerate 10 hit points per turn. At the beginning of each turn, if there are enemy cards in the tower attack range, the enemy with the lowest HP will be attacked by 15 physical damage;
+
+The game rules are still in development, if you have any ideas, please feel free to open an issue and share it with us!
 Fell free to make any [suggestions on hero balances here](https://github.com/rafaelcastrocouto/dotacard/issues/5)
 
 ## How to setup a local server
