@@ -137,9 +137,3 @@ Another way to learn how to code the skills is to [read other heroes skills](htt
 As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. Then you can use `node server.js` to setup your localhost and test if everything worked out as you expected. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from the developer tools window.
 
 [**Don't forget to take a break and just play!**][1]
-
----
-
-Powered by
-
-[![Powered by Github, Heroku, Grunt and Jquery](http://rafaelcastrocouto.github.io/dotacard/client/img/poweredby-banner.jpg)][1]
