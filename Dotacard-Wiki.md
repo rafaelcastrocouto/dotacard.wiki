@@ -28,9 +28,9 @@ Physical **attack** damage is reduced armor, magic damage is reduced by resistan
                                             17 to 18 total mana = 9 cards;
                                             19 to 20 total mana = 10 cards;
 
-If a player don't take any action with a hero that's channeling an ability, the channel will continue at the end of the turn. Stunning a a hero that's channeling an ability interrupt the cast.
+If a player don't take any action with a hero that's **channeling** an ability, the channel will continue at the end of the turn. Stunning a a hero that's channeling an ability interrupt the cast.
 
-If a hero dies, he will reborn after 8 turns. Every time a player hero is brought back to life, the player fountain loses one hit point. If a card is placed on the bottom left spot (aka fountain area), it will regenerate 10 hit points per turn. At the beginning of each turn, if there are enemy cards in the tower attack range, the enemy with the lowest HP will be attacked by 16 physical damage;
+If a hero dies, he will reborn after 8 turns. Every time a player hero is brought back to life, the player **fountain** loses one hit point. If a card is placed on the bottom left spot (aka fountain area), it will regenerate 10 hit points per turn. At the beginning of each turn, if there are enemy cards in the tower attack range, the enemy with the lowest HP will be attacked by 16 physical damage;
 
 The game rules are still in development, if you have any ideas, please feel free to open an issue and share it with us!
 Fell free to make any [suggestions on hero balances here](https://github.com/rafaelcastrocouto/dotacard/issues/5)
@@ -42,33 +42,29 @@ Fell free to make any [suggestions on hero balances here](https://github.com/raf
 
  * **![Linux](https://sites.google.com/site/rafaelcastrocouto/download/linux.png "Linux") Linux**
 
-    1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/) - (Alt [package manager](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager))
+    1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
 
-    2 - [Fork][2] or [download][3] this repository
+    2 - [Fork][2] or [download][3] this git repository
 
-    3 - Run the following commands in a [terminal](https://help.ubuntu.com/community/UsingTheTerminal), at the repository folder:
+    3 - Run the following commands in a [terminal](https://help.ubuntu.com/community/UsingTheTerminal), at the repository folder you just downloaded:
 
     `npm install` and press **Enter** (it worked if it ends with ok)
 
-    `HOST=localhost PORT=80 node server.js` and press **Enter**
+    `HOST=localhost PORT=80 node server.js` and press **Enter** (default port: 5000)
 
-    You can also run `server.sh` as an alternative to step 3
-
-    And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/)
+    And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
 
  * **![Windows](https://sites.google.com/site/rafaelcastrocouto/download/win.png "Windows") Windows**
 
     1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
 
-    2 - [Fork][2] or [download][3] this repository (Alt [Github for Windows](https://windows.github.com/))
+    2 - [Fork][2] or [download][3] this git repository (You can use [Github for Windows](https://windows.github.com/))
 
-    3 - Run the following commands in a [prompt](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window), at the repository folder, type
+    3 - Run the following commands in a [prompt](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/), at the repository folder you just downloaded:
 
     `npm install` and press **Enter** (it worked if it ends with ok)
 
-    `set HOST=localhost& set PORT=80& node server.js` and press **Enter**
-
-    You can also run `server.bat` as an alternative to step 3
+    `set HOST=localhost& set PORT=80& node server.js` and press **Enter** (default port: 5000)
 
     And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
 
