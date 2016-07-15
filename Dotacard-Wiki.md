@@ -38,6 +38,7 @@ The game rules are still in development, if you have any ideas, please feel free
 Fell free to make any [suggestions on hero balances here](https://github.com/rafaelcastrocouto/dotacard/issues/5)
 
 [![Steam Greenlight Banner](http://rafaelcastrocouto.github.io/dotacard/client/img/greenlight-banner.png)][4]
+
 ## How to setup a local server
 
 **Local install: easy 3-step setup**
