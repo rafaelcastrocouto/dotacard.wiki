@@ -20,14 +20,6 @@ Physical **attack** damage is reduced armor, magic damage is reduced by resistan
 
 **Skill** cards are randomly picked at the beginning of each turn. Passive skills and toggle skills (like Pudge-Rot and Lone Driud-True Form) do not prevent other actions in the same turn. The number of skills in each deck is determined by both the hero mana and the skill cooldown. The number of cards picked and maximum cards at hand are easily calculated based on the sum of the team heroes total mana pool.
 
-    **Cards per Turn** = ManaSum/5          **Maximum cards at hand** = ManaSum/2
-    10 to 12 total mana = 2 cards;          10 total mana = 5 cards; 
-    12 to 17 total mana = 3 cards;          11 to 12 total mana = 6 cards;
-    18 to 20 total mana = 4 cards;          13 to 14 total mana = 7 cards;
-                                            15 to 16 total mana = 8 cards;
-                                            17 to 18 total mana = 9 cards;
-                                            19 to 20 total mana = 10 cards;
-
 If a player don't take any action with a hero that's **channeling** an ability, the channel will continue at the end of the turn. Stunning a a hero that's channeling an ability interrupt the cast.
 
 If a hero dies, he will reborn after 8 turns. Every time a player hero is brought back to life, the player **fountain** loses one hit point. If a card is placed on the bottom left spot (aka fountain area), it will regenerate 10 hit points per turn. 
@@ -80,25 +72,6 @@ Bountysouce [$100 reward](https://www.bountysource.com/issues/6711442-help-in-th
 The most crucial part of developing a new hero is how to adapt his skills into the DotaCard game system. This can be trivial, like the direct damage of Lina's ultimate (Laguna Blade) or really tricky, like Magnus ultimate (Reverse Polarity). The card **turn based system** implemented has the objective of keeping possible a **real match** with actual cards, a 10-sided dice, a paper and a pencil, so try to keep this in mind (in other words: make simple maths).
 
 Hero values are based on lvl 15, skill values are based on lvl 4, and ultimate values are based on lvl 2, which should reflect a mid/late game. The **armor and magic resistance** have been adapted to absolute damage reduction values in order to make damage calculation easier in a real match.
-
-     Total physical damage = physical damage - armor
-     Total magical damage = magical damage - resistance   
-
-**Range System** 
-
-<pre>
-      0     1      2        3         4          5           6          7           8
-Range:        |  Melee |  Short  | Ranged  |   Long
-Speed:   Slow | Normal |  Fast                                          ▒          ▒▒▒
-                                                 ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
-                            ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
-            ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
-      ▓    ▒▓▒    ▒▓▒     ▒░▓░▒     ▒░▓░▒     ▒░░▓░░▒     ▒░░▓░░▒   ▒░░░▓░░░▒   ▒░░░▓░░░▒
-            ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
-                            ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
-                                                 ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
-                                                                        ▒          ▒▒▒
-</pre>
 
 Once you are clear on how to implement all hero skills you are **extremely advised** to [open an issue](https://github.com/rafaelcastrocouto/dotacard/issues/new) titled with the hero name and explaining how you intend to adapt his skills just to be sure your work will be quickly accepted. And I will get in touch with [Dopatwo](https://www.youtube.com/user/dopatwo) in order to make some real nice images for your hero cards!
 
