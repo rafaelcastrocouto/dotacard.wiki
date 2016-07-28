@@ -35,6 +35,8 @@ Fell free to make any [suggestions on hero balances here](https://github.com/raf
 
 **Local install: easy 3-step setup**
 
+If you want to setup your own local server instead of [playing online][1], just follow this steps: 
+
  * **![Linux](https://sites.google.com/site/rafaelcastrocouto/download/linux.png "Linux") Linux**
 
     1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
