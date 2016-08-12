@@ -95,14 +95,17 @@ A good way to learn how to code the skills is to [read other heroes skills](http
 
 Here is an example to keep you going, Crystal Maiden - Frostbite (game.skills.cm.freeze):
 
-    freeze: {
-      cast: function (skill, source, target) { // Crystal Maiden is the cast source
+```javascript
+game.skills.cm = {
+  // ...
+  freeze: {
+    cast: function (skill, source, target) { // Crystal Maiden is the cast source
         var buff = source.addBuff(target, skill); // buffs added with addBuff will auto expire
         target.addClass('rooted disarmed'); // addClass is a [jQuery](https://api.jquery.com/addclass/) method 
         target.on('turnend.cm-freeze', this.turnend); // attach turnend event
         target.stopChanneling();
-      },
-      turnend: function (event, eventdata) { // the turn end event
+    },
+    turnend: function (event, eventdata) { // the turn end event
         var target = eventdata.target;
         var buff = target.getBuff('cm-freeze');
         var source = buff.data('source'); // Crystal Maiden is the buff source
@@ -112,8 +115,11 @@ Here is an example to keep you going, Crystal Maiden - Frostbite (game.skills.cm
           target.removeClass('rooted disarmed'); // removeClass is a [jQuery](https://api.jquery.com/removeClass/) method 
           target.off('turnend.cm-freeze'); // detach the event
         }
-      }
     }
+  },
+  // ...
+}
+```
 
 After some coding, you can debug your hero at [http://localhost/debug.html](http://localhost//debug.html) and all changes will be applied after a simple browser reload. As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. Then you can use `node server.js` to setup your localhost and test if everything worked out as you expected. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from chrome developer tools but it can be done in a terminal/prompt as well.
 
@@ -121,9 +127,9 @@ After some coding, you can debug your hero at [http://localhost/debug.html](http
 
 If you think your hero have skills that will require extra methods, you should tell me in the corresponding hero's issue so I can give you some help. But if you are like me, and want to do it all by yourself, it really ain't that hard. In order to accomplish this, you will have to **learn the available methods** in the [game javascript directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/). Since this is a huge amount of data that contains all game logics, in order to make it easier and faster, here are the most important files for you to focus:
 
-  * [game.card](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/modules/card.js), where you can find methods like `game.card.select`, `game.card.move` and , `game.card.discard`;
-  * [game.player](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/table/player.js) and [game.enemy](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/table/enemy.js), where you can find methods like `game.player.attack`, `game.player.cast` and `game.player.buyCard`.
+  * [game.card](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/core/card.js), where you can find methods like `game.card.select`, `game.card.move` and , `game.card.discard`;
+  * [game.player](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/core/player.js) and [game.enemy](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/core/enemy.js), where you can find methods like `game.player.attack`, `game.player.cast` and `game.player.buyCard`.
   * [game.map](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/table/map.js), where you can find methods like `game.map.getX`, `game.card.inRange` and `game.card.mirrorPosition`;
-  * [game.skill](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/modules/skill.js), where you can find methods like `game.skill.cast`, `game.skill.opponentsInRange` and `game.skill.summon`; 
+  * [game.skill](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/core/skill.js), where you can find methods like `game.skill.cast`, `game.skill.opponentsInRange` and `game.skill.summon`; 
 
 I promise I'll write a full documentation soon...
