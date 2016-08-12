@@ -102,7 +102,7 @@ game.skills.cm = {
     cast: function (skill, source, target) { // Crystal Maiden is the cast source
         var buff = source.addBuff(target, skill); // buffs added with addBuff will auto expire
         target.addClass('rooted disarmed'); // addClass is a [jQuery](https://api.jquery.com/addclass/) method 
-        target.on('turnend.cm-freeze', this.turnend); // attach turnend event
+        target.on('turnend.cm-freeze', this.turnend); // attach turnend event - on is a [jQuery](https://api.jquery.com/on/) method
         target.stopChanneling();
     },
     turnend: function (event, eventdata) { // the turn end event
@@ -113,7 +113,7 @@ game.skills.cm = {
           source.damage(buff.data('dot'), target, buff.data('damage type'));
         } else { // end of the buff effect
           target.removeClass('rooted disarmed'); // removeClass is a [jQuery](https://api.jquery.com/removeClass/) method 
-          target.off('turnend.cm-freeze'); // detach the event
+          target.off('turnend.cm-freeze'); // detach the event - off is a [jQuery](https://api.jquery.com/off/) method
         }
     }
   },
