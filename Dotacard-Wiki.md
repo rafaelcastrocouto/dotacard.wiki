@@ -22,7 +22,7 @@ Physical **attack** damage is reduced armor, magic damage is reduced by resistan
 
 If a player don't take any action with a hero that's **channeling** an ability, the channel will continue at the end of the turn. Stunning a a hero that's channeling an ability interrupt the cast.
 
-If a hero dies, he will reborn after 8 turns. Every time a player hero is brought back to life, the player **fountain** loses one hit point. If a card is placed on the bottom left spot (aka fountain area), it will regenerate 10 hit points per turn. 
+If a hero dies, he will reborn after 8 turns. Every time a player hero is brought back to life, the player **fountain** loses 8 hit point. If a card is placed on the bottom left spot (aka fountain area), it will regenerate 10 hit points per turn. 
 
 At the beginning of each turn, if there are enemy cards in the tower attack range (player area), the enemy with the lowest HP will be attacked by 16 physical damage; If a tower is destroyed the game ends and beers are on the loser!
 
