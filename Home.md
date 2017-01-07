@@ -4,6 +4,7 @@
 
 Here you can learn more on how to play the game and how to help on the game development.
 
+* [Playing with real cards](#playing-with-real-cards)
 * [How to setup a local server](https://github.com/rafaelcastrocouto/dotacard/wiki/How-to-setup-a-local-server)
 * [How to develop a new hero](https://github.com/rafaelcastrocouto/dotacard/wiki/How-to-develop-a-new-hero)
 
