@@ -8,31 +8,6 @@
 
 [5]: http://dotacard.ga
 
-## Game Rules
-
-The game is turn based and you are only able to perform actions during your turn. Every unit under the player control can make one action per turn. Any movement, attack or active skill cast is considered an action. In order to attack or cast a skill, the targets must be within range of the attacker/caster.
-
-If a unit is stunned, it won't be able to make any actions (maybe Ursa's ultimate might be an exception here). If a unit is silenced, it wont be able to cast active skills. If a unit is rooted, it won't be able to move (disabled skills: Blink​, Teleportation​, Charge of Darkness​, Phase Shift​, Tricks of the Trade). If a unit is disarmed, it won't be able to attack. 
-
-Diagonal **movement** is only allowed if the unit isn't slowed and there's a valid orthogonal path. Cards cannot overlap on the same spot and speed bonus allows one extra vertical movement.
-
-Physical **attack** damage is reduced armor, magic damage is reduced by resistance and pure damage is not reduced. To calculate the final damage all you have to do is subtract [physical damage - armor] and [magic damage - resistance]
-
-**Skill** cards are randomly picked at the beginning of each turn. Passive skills and toggle skills (like Pudge-Rot and Lone Driud-True Form) do not prevent other actions in the same turn. The number of skills in each deck is determined by both the hero mana and the skill cooldown. The number of cards picked and maximum cards at hand are easily calculated based on the sum of the team heroes total mana pool.
-
-If a player don't take any action with a hero that's **channeling** an ability, the channel will continue at the end of the turn. Stunning a a hero that's channeling an ability interrupt the cast.
-
-If a hero dies, he will reborn after 8 turns. Every time a player hero is brought back to life, the player **fountain** loses 8 hit point. If a card is placed on the bottom left spot (aka fountain area), it will regenerate 10 hit points per turn. 
-
-At the beginning of each turn, if there are enemy cards in the tower attack range (player area), the enemy with the lowest HP will be attacked by 16 physical damage; If a tower is destroyed the game ends and beers are on the loser!
-
-The game rules are still in development, if you have any ideas, please feel free to open an issue and share it with us!
-Fell free to make any [suggestions on hero balances here](https://github.com/rafaelcastrocouto/dotacard/issues/5)
-
-[![Steam Greenlight Banner](http://rafaelcastrocouto.github.io/dotacard/client/img/social/greenlight-banner.png)][4]
-
-## How to setup a local server
-
 **Local install: easy 3-step setup**
 
 If you want to setup your own local server instead of [playing online][1], just follow this steps: 
