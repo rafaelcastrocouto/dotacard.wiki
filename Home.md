@@ -71,6 +71,7 @@ In order to attack an enemy, he must be within range of the attacking unit. All 
 If a hero is killed, it will be moved to the heroes cemetery. After eight turns he will reborn, removing 8 HP points from the tower then, the hero is placed on the first free spot among the heroes starting row, left to right. If the tower falls the game is over.
 
 ***8 - Skills***
+
 Skill cards are randomly picked at the beginning of each turn. 
 Passives, instant cast and toggle skills will not count as an action and the hero will still be able to move, attack or cast.
 If a passive skill card is used, it should be removed from the board since it will not be used again. 
