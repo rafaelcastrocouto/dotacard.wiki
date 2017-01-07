@@ -29,7 +29,7 @@ At the beginning of each turn, if there are enemy cards in the tower attack rang
 The game rules are still in development, if you have any ideas, please feel free to open an issue and share it with us!
 Fell free to make any [suggestions on hero balances here](https://github.com/rafaelcastrocouto/dotacard/issues/5)
 
-[![Steam Greenlight Banner](http://rafaelcastrocouto.github.io/dotacard/client/img/greenlight-banner.png)][4]
+[![Steam Greenlight Banner](http://rafaelcastrocouto.github.io/dotacard/client/img/social/greenlight-banner.png)][4]
 
 ## How to setup a local server
 
