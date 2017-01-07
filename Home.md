@@ -4,9 +4,8 @@
 
 Here you can learn more on how to play the game and how to help on the game development.
 
-* [Game Rules](https://github.com/rafaelcastrocouto/dotacard/wiki/Dotacard-Wiki#game-rules)
-* [How to setup a local server](https://github.com/rafaelcastrocouto/dotacard/wiki/Dotacard-Wiki#how-to-setup-a-local-server)
-* [How to develop a new hero](https://github.com/rafaelcastrocouto/dotacard/wiki/Dotacard-Wiki#how-to-develop-a-new-hero)
+* [How to setup a local server](https://github.com/rafaelcastrocouto/dotacard/wiki/How-to-setup-a-local-server)
+* [How to develop a new hero](https://github.com/rafaelcastrocouto/dotacard/wiki/How-to-develop-a-new-hero)
 
 [![Steam Greenlight Banner](http://rafaelcastrocouto.github.io/dotacard/client/img/social/greenlight-banner.png)][2]
 
