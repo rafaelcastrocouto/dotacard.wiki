@@ -14,7 +14,7 @@ The game is turn based and you are only able to perform actions during your turn
 
 If a unit is stunned, it won't be able to make any actions (maybe Ursa's ultimate might be an exception here). If a unit is silenced, it wont be able to cast active skills. If a unit is rooted, it won't be able to move (disabled skills: Blink​, Teleportation​, Charge of Darkness​, Phase Shift​, Tricks of the Trade). If a unit is disarmed, it won't be able to attack. 
 
-Diagonal **movement** is only allowed if the unit isn't slowed and there's a valid vertical path. Cards cannot overlap on the same spot and speed bonus allows one extra vertical movement.
+Diagonal **movement** is only allowed if the unit isn't slowed and there's a valid orthogonal path. Cards cannot overlap on the same spot and speed bonus allows one extra vertical movement.
 
 Physical **attack** damage is reduced armor, magic damage is reduced by resistance and pure damage is not reduced. To calculate the final damage all you have to do is subtract [physical damage - armor] and [magic damage - resistance]
 
