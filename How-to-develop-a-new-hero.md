@@ -32,7 +32,7 @@ Now you must add the **skills and their values** in [skills.json](https://github
 
 Next is the hard part, implement the skills in game. If you are following this carefully and explored a little the [client directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/), you should know by now that the skill should be coded in the [skills directory](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/skills/). 
 
-A good way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/skills) in order to understand the logic behind skills in DotaCard. Of course you might need methods and properties from other files and it might even be the case of creating new functions in order to be able to implement the new hero, but if there's no issue about your hero, go on and finish one up all by yourself (I dare you!)
+A good way to learn how to code the skills is to [read other heroes skills](https://github.com/rafaelcastrocouto/dotacard/blob/gh-pages/client/js/skills) in order to understand the logic behind skills in DotaCard. Of course you might need methods and properties from other files and it might even be the case of creating new functions in order to be able to implement the new hero. But don't worry, if that's the case I will do all the hard work for you if you need it! But if there's no issue about your hero's skills and you have it all figured out, go on and finish one up all by yourself (I dare you!)
 
 Here is an example to keep you going, Crystal Maiden - Frostbite (game.skills.cm.freeze):
 
