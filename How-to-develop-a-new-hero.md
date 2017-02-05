@@ -62,7 +62,7 @@ game.skills.cm = {
 }
 ```
 
-After some coding, you can debug your hero at [http://localhost/debug.html](http://localhost//debug.html) and all changes will be applied after a simple browser reload. As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. Then you can use `node server.js` to setup your localhost and test if everything worked out as you expected. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from chrome developer tools but it can be done in a terminal/prompt as well.
+You can use `node server.js` to setup your localhost, you can debug the game with your new hero at [http://localhost/debug.html](http://localhost/debug.html) and all changes will be applied after a simple browser reload. As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from chrome developer tools but it can be done in a terminal/prompt as well.
 
 [**Don't forget to take a break and just play!**][1]
 
