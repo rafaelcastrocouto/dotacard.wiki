@@ -60,7 +60,7 @@ game.skills.cm = {
 }
 ```
 
-You can use `node server.js` to setup your localhost, you can debug the game with your new hero at [http://localhost/debug.html](http://localhost/debug.html) and all changes will be applied after a simple browser reload. As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up. I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from chrome developer tools but it can be done in a terminal/prompt as well.
+You can use `node server.js` to setup your localhost, and debug the game with your new hero after including the skill file script in the [debug.html](https://github.com/rafaelcastrocouto/foda/blob/master/client/debug.html) file at [http://localhost:5000/debug.html](http://localhost:5000/debug.html) and all changes will be applied after a simple browser reload. As soon as your code is done you should use the command `grunt` in the game root directory in order to bundle everything up and make some final tests at [http://localhost:5000](http://localhost:5000). I like to use [Yez!](https://github.com/krasimir/yez) to be able to run this commands from chrome developer tools but it can be done in a terminal/prompt as well.
 
 [**Don't forget to take a break and just play!**][1]
 
