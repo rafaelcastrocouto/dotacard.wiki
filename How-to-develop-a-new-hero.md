@@ -63,7 +63,8 @@ If you think your hero have skills that will require extra methods, you should t
   * [game.map](https://github.com/rafaelcastrocouto/foda/blob/master/client/js/table/map.js), where you can find methods like `game.map.getX`, `game.card.inRange` and `game.card.mirrorPosition`;
   * [game.skill](https://github.com/rafaelcastrocouto/foda/blob/master/client/js/core/skill.js), where you can find methods like `game.skill.cast`, `game.skill.opponentsInRange` and `game.skill.summon`; 
 
-I promise I'll write a full documentation soon...
+I promise I'll write a full documentation soon... in the mean time, check out the Venge commit, it's a great example:
+https://github.com/rafaelcastrocouto/foda/commit/ce831d7e207e0aa83e6c484886c793ca4a2c3e5e 
 
 [1]: https://foda-app.herokuapp.com
 
