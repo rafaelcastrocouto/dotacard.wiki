@@ -47,17 +47,19 @@ The range system is used to check units within attack/cast. It can be increased 
 
 ***7 - RANGE/MOVEMENT List***
 <pre>
-Steps: 0     1      2        3         4          5           6          7           8
-Range:    Small | Melee  | Short  | Ranged  |   Long
-Speed:    Slow  | Walk   | Normal |  Run    |   Fast                     ▒          ▒▒▒
-                                                  ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
-                             ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
-             ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
-       ▓    ▒▓▒    ▒▓▒     ▒░▓░▒     ▒░▓░▒     ▒░░▓░░▒     ▒░░▓░░▒   ▒░░░▓░░░▒   ▒░░░▓░░░▒
-             ▒     ▒▒▒      ▒░▒      ▒░░░▒      ▒░░░▒      ▒░░░░░▒    ▒░░░░░▒    ▒░░░░░░░▒
-                             ▒        ▒▒▒       ▒▒░▒▒       ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒
-                                                  ▒          ▒▒▒       ▒▒░▒▒       ▒░░░▒
-                                                                         ▒          ▒▒▒
+Steps:     0   |     1        2        3         4          5           6          7            8
+Range: Disarmed|    Small |  Melee  | Short  |  Long    |  Ranged  |    Far   |   Away    |     Max
+Speed: Rooted  | Max Slow | -1 Slow | Normal | +1 Speed | +2 Speed | +3 Speed | +4 Speed  | +5 Speed
+   
+                                                                                    ▒           ▒▒▒
+                                                             ▒         ▒▒▒        ▒▒░▒▒        ▒░░░▒
+                                        ▒        ▒▒▒       ▒▒░▒▒      ▒░░░▒      ▒░░░░░▒      ▒░░░░░▒
+                     ▒       ▒▒▒       ▒░▒      ▒░░░▒      ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒     ▒░░░░░░░▒
+            ▓       ▒▓▒      ▒▓▒      ▒░▓░▒     ▒░▓░▒     ▒░░▓░░▒    ▒░░▓░░▒    ▒░░░▓░░░▒    ▒░░░▓░░░▒
+                     ▒       ▒▒▒       ▒░▒      ▒░░░▒      ▒░░░▒     ▒░░░░░▒     ▒░░░░░▒     ▒░░░░░░░▒
+                                        ▒        ▒▒▒       ▒▒░▒▒      ▒░░░▒      ▒░░░░░▒      ▒░░░░░▒
+                                                             ▒         ▒▒▒        ▒▒░▒▒        ▒░░░▒
+                                                                                    ▒           ▒▒▒
 </pre>
 
 ***8 - Attack***
