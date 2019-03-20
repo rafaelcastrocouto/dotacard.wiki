@@ -12,7 +12,7 @@
 
 If you want to setup your own local server instead of [playing online][1], just follow this steps: 
 
- * **![Linux](https://sites.google.com/site/rafaelcastrocouto/download/linux.png "Linux") Linux**
+ **Linux**
 
     1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
 
@@ -26,7 +26,7 @@ If you want to setup your own local server instead of [playing online][1], just 
 
     And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
 
- * **![Windows](https://sites.google.com/site/rafaelcastrocouto/download/win.png "Windows") Windows**
+ **Windows**
 
     1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
 
