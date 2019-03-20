@@ -12,7 +12,7 @@
 
 If you want to setup your own local server instead of [playing online][1], just follow this steps: 
 
- **Linux**
+ * **Linux**
 
     1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
 
@@ -24,9 +24,7 @@ If you want to setup your own local server instead of [playing online][1], just 
 
     `HOST=localhost PORT=80 node server.js` and press **Enter** (default port: 5000)
 
-    And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
-
- **Windows**
+ * **Windows**
 
     1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
 
@@ -38,4 +36,4 @@ If you want to setup your own local server instead of [playing online][1], just 
 
     `set HOST=localhost& set PORT=80& node server.js` and press **Enter** (default port: 5000)
 
-    And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
+  And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
