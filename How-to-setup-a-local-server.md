@@ -1,39 +1,24 @@
-[1]: http://dotacard.herokuapp.com
 
-[2]: https://github.com/rafaelcastrocouto/dotacard/fork
+## Hacking at Home
 
-[3]: https://github.com/rafaelcastrocouto/dotacard/archive/gh-pages.zip
+1. [Download](http://nodejs.org/download/) and install Node.js
 
-[4]: http://steamcommunity.com/sharedfiles/filedetails/?id=500624204
+1. [Fork](https://github.com/rafaelcastrocouto/dotacard/fork) and [clone](https://git-scm.com/docs/git-clone) this repo
 
-[5]: http://dotacard.ga
+1. Install the dependencies: `npm install` (if all you will edit is the front-end, you can skip steps 4, 5 and 6 and just set `MONGO_CONN=""` inside `.env`)
 
-**Local install: easy 3-step setup**
+1. Create a free Mongo DB at [mlab.com](https://mlab.com/) *(or at any other mongo server)*
 
-If you want to setup your own local server instead of [playing online][1], just follow this steps: 
+1. Create an user to access your DB *(you can do this, and all DB related setup, in the mlab.com web interface)*
 
- * **Linux**
+1. Create a collection named `collection` in your mongo db and inside it, create a document with this content: `{"document": "dotacard"}`
 
-    1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
+1. Set up you environment config copping `EXAMPLE.env` to `.env`, then edit `.env` with your DB connection URL (in Windows you need to create `.env.` - note the last dot will be auto removed)
 
-    2 - [Fork][2] or [download][3] this git repository
+1. Build client side bundle: `npm run build` (or `grunt`)
 
-    3 - Run the following commands in a [terminal](https://help.ubuntu.com/community/UsingTheTerminal), at the repository folder you just downloaded:
+1. Run the server: `npm start` (or `node server.js`)
 
-    `npm install` and press **Enter** (it worked if it ends with ok)
+1. Happy Hacking!
 
-    `HOST=localhost PORT=80 node server.js` and press **Enter** (default port: 5000)
-
- * **Windows**
-
-    1 - [Download](http://nodejs.org/download/) and install [Nodejs](http://nodejs.org/)
-
-    2 - [Fork][2] or [download][3] this git repository (You can use [Github for Windows](https://windows.github.com/))
-
-    3 - Run the following commands in a [prompt](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/), at the repository folder you just downloaded:
-
-    `npm install` and press **Enter** (it worked if it ends with ok)
-
-    `set HOST=localhost& set PORT=80& node server.js` and press **Enter** (default port: 5000)
-
-  And it's done! If everything worked correctly you can access your [local server at http://localhost/](http://localhost/) and if you are a developer you can [debug at http://localhost/debug.html](http://localhost//debug.html) 
+After you change any UI code, you must access `host:port/debug.html` or run `npm run build` to bundle the code.
